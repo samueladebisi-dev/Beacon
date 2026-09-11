@@ -1,0 +1,551 @@
+{
+  "bm25": {
+    "overall": {
+      "cases": 106,
+      "answerable_cases": 94,
+      "unsupported_cases": 12,
+      "accuracy": 0.6038,
+      "accuracy_answerable": 0.5957,
+      "retrieval": {
+        "hit_rate": 0.9681,
+        "precision": 0.406,
+        "recall": 0.9415,
+        "f1": 0.5673,
+        "mrr": 0.922,
+        "ndcg": 0.9196,
+        "context_precision": 0.5126,
+        "context_fact_recall": 0.8936
+      },
+      "answer": {
+        "fact_coverage": 0.7229,
+        "faithfulness": 0.994,
+        "answer_relevance": 0.7926,
+        "hallucination_rate": 0.012
+      },
+      "abstention": {
+        "precision": 0.4211,
+        "recall": 0.6667,
+        "f1": 0.5161,
+        "true_refusals": 8,
+        "wrong_refusals": 11,
+        "missed_refusals": 4
+      },
+      "latency_ms_p50": 3.02
+    },
+    "test_split": {
+      "cases": 75,
+      "answerable_cases": 68,
+      "unsupported_cases": 7,
+      "accuracy": 0.5733,
+      "accuracy_answerable": 0.5735,
+      "retrieval": {
+        "hit_rate": 0.9706,
+        "precision": 0.4029,
+        "recall": 0.9338,
+        "f1": 0.5629,
+        "mrr": 0.9387,
+        "ndcg": 0.9257,
+        "context_precision": 0.5042,
+        "context_fact_recall": 0.9191
+      },
+      "answer": {
+        "fact_coverage": 0.7,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7924,
+        "hallucination_rate": 0.0
+      },
+      "abstention": {
+        "precision": 0.3333,
+        "recall": 0.5714,
+        "f1": 0.4211,
+        "true_refusals": 4,
+        "wrong_refusals": 8,
+        "missed_refusals": 3
+      },
+      "latency_ms_p50": 3.03
+    },
+    "dev_split": {
+      "cases": 31,
+      "answerable_cases": 26,
+      "unsupported_cases": 5,
+      "accuracy": 0.6774,
+      "accuracy_answerable": 0.6538,
+      "retrieval": {
+        "hit_rate": 0.9615,
+        "precision": 0.4141,
+        "recall": 0.9615,
+        "f1": 0.5789,
+        "mrr": 0.8782,
+        "ndcg": 0.9036,
+        "context_precision": 0.5346,
+        "context_fact_recall": 0.8269
+      },
+      "answer": {
+        "fact_coverage": 0.7826,
+        "faithfulness": 0.9783,
+        "answer_relevance": 0.7929,
+        "hallucination_rate": 0.0435
+      },
+      "abstention": {
+        "precision": 0.5714,
+        "recall": 0.8,
+        "f1": 0.6667,
+        "true_refusals": 4,
+        "wrong_refusals": 3,
+        "missed_refusals": 1
+      },
+      "latency_ms_p50": 3.02
+    },
+    "by_category": {
+      "ambiguous": {
+        "cases": 8,
+        "accuracy": 0.5
+      },
+      "direct_factual": {
+        "cases": 40,
+        "accuracy": 0.875
+      },
+      "misleading_premise": {
+        "cases": 10,
+        "accuracy": 0.7
+      },
+      "multi_document": {
+        "cases": 10,
+        "accuracy": 0.3
+      },
+      "multi_step": {
+        "cases": 10,
+        "accuracy": 0.3
+      },
+      "paraphrased": {
+        "cases": 16,
+        "accuracy": 0.25
+      },
+      "unsupported": {
+        "cases": 12,
+        "accuracy": 0.6667
+      }
+    },
+    "failures": {
+      "fact_not_in_retrieved_context": 7,
+      "wrongly_refused": 9,
+      "answer_missing_fact": 19,
+      "retrieval_miss": 1,
+      "retrieval_miss_refused": 2,
+      "answered_unsupported": 4
+    },
+    "passed": 64,
+    "failed": 42
+  },
+  "dense": {
+    "overall": {
+      "cases": 106,
+      "answerable_cases": 94,
+      "unsupported_cases": 12,
+      "accuracy": 0.5849,
+      "accuracy_answerable": 0.5745,
+      "retrieval": {
+        "hit_rate": 0.9787,
+        "precision": 0.3918,
+        "recall": 0.9592,
+        "f1": 0.5564,
+        "mrr": 0.9397,
+        "ndcg": 0.933,
+        "context_precision": 0.5085,
+        "context_fact_recall": 0.8936
+      },
+      "answer": {
+        "fact_coverage": 0.716,
+        "faithfulness": 0.9877,
+        "answer_relevance": 0.8016,
+        "hallucination_rate": 0.037
+      },
+      "abstention": {
+        "precision": 0.381,
+        "recall": 0.6667,
+        "f1": 0.4848,
+        "true_refusals": 8,
+        "wrong_refusals": 13,
+        "missed_refusals": 4
+      },
+      "latency_ms_p50": 3.45
+    },
+    "test_split": {
+      "cases": 75,
+      "answerable_cases": 68,
+      "unsupported_cases": 7,
+      "accuracy": 0.56,
+      "accuracy_answerable": 0.5588,
+      "retrieval": {
+        "hit_rate": 0.9706,
+        "precision": 0.3963,
+        "recall": 0.9436,
+        "f1": 0.5582,
+        "mrr": 0.9387,
+        "ndcg": 0.925,
+        "context_precision": 0.4971,
+        "context_fact_recall": 0.9191
+      },
+      "answer": {
+        "fact_coverage": 0.6949,
+        "faithfulness": 0.9944,
+        "answer_relevance": 0.7995,
+        "hallucination_rate": 0.0169
+      },
+      "abstention": {
+        "precision": 0.3077,
+        "recall": 0.5714,
+        "f1": 0.4,
+        "true_refusals": 4,
+        "wrong_refusals": 9,
+        "missed_refusals": 3
+      },
+      "latency_ms_p50": 3.43
+    },
+    "dev_split": {
+      "cases": 31,
+      "answerable_cases": 26,
+      "unsupported_cases": 5,
+      "accuracy": 0.6452,
+      "accuracy_answerable": 0.6154,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "precision": 0.3801,
+        "recall": 1.0,
+        "f1": 0.5508,
+        "mrr": 0.9423,
+        "ndcg": 0.9538,
+        "context_precision": 0.5385,
+        "context_fact_recall": 0.8269
+      },
+      "answer": {
+        "fact_coverage": 0.7727,
+        "faithfulness": 0.9697,
+        "answer_relevance": 0.8072,
+        "hallucination_rate": 0.0909
+      },
+      "abstention": {
+        "precision": 0.5,
+        "recall": 0.8,
+        "f1": 0.6154,
+        "true_refusals": 4,
+        "wrong_refusals": 4,
+        "missed_refusals": 1
+      },
+      "latency_ms_p50": 3.46
+    },
+    "by_category": {
+      "ambiguous": {
+        "cases": 8,
+        "accuracy": 0.5
+      },
+      "direct_factual": {
+        "cases": 40,
+        "accuracy": 0.825
+      },
+      "misleading_premise": {
+        "cases": 10,
+        "accuracy": 0.7
+      },
+      "multi_document": {
+        "cases": 10,
+        "accuracy": 0.3
+      },
+      "multi_step": {
+        "cases": 10,
+        "accuracy": 0.3
+      },
+      "paraphrased": {
+        "cases": 16,
+        "accuracy": 0.25
+      },
+      "unsupported": {
+        "cases": 12,
+        "accuracy": 0.6667
+      }
+    },
+    "failures": {
+      "fact_not_in_retrieved_context": 8,
+      "wrongly_refused": 11,
+      "answer_missing_fact": 19,
+      "retrieval_miss_refused": 2,
+      "answered_unsupported": 4
+    },
+    "passed": 62,
+    "failed": 44
+  },
+  "hybrid": {
+    "overall": {
+      "cases": 106,
+      "answerable_cases": 94,
+      "unsupported_cases": 12,
+      "accuracy": 0.5943,
+      "accuracy_answerable": 0.5851,
+      "retrieval": {
+        "hit_rate": 0.9787,
+        "precision": 0.3913,
+        "recall": 0.9592,
+        "f1": 0.5558,
+        "mrr": 0.922,
+        "ndcg": 0.9248,
+        "context_precision": 0.5064,
+        "context_fact_recall": 0.8936
+      },
+      "answer": {
+        "fact_coverage": 0.7108,
+        "faithfulness": 0.994,
+        "answer_relevance": 0.7984,
+        "hallucination_rate": 0.012
+      },
+      "abstention": {
+        "precision": 0.4211,
+        "recall": 0.6667,
+        "f1": 0.5161,
+        "true_refusals": 8,
+        "wrong_refusals": 11,
+        "missed_refusals": 4
+      },
+      "latency_ms_p50": 3.12
+    },
+    "test_split": {
+      "cases": 75,
+      "answerable_cases": 68,
+      "unsupported_cases": 7,
+      "accuracy": 0.5733,
+      "accuracy_answerable": 0.5735,
+      "retrieval": {
+        "hit_rate": 0.9706,
+        "precision": 0.3919,
+        "recall": 0.9436,
+        "f1": 0.5538,
+        "mrr": 0.9314,
+        "ndcg": 0.9236,
+        "context_precision": 0.4971,
+        "context_fact_recall": 0.9191
+      },
+      "answer": {
+        "fact_coverage": 0.7,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7963,
+        "hallucination_rate": 0.0
+      },
+      "abstention": {
+        "precision": 0.3333,
+        "recall": 0.5714,
+        "f1": 0.4211,
+        "true_refusals": 4,
+        "wrong_refusals": 8,
+        "missed_refusals": 3
+      },
+      "latency_ms_p50": 3.08
+    },
+    "dev_split": {
+      "cases": 31,
+      "answerable_cases": 26,
+      "unsupported_cases": 5,
+      "accuracy": 0.6452,
+      "accuracy_answerable": 0.6154,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "precision": 0.3897,
+        "recall": 1.0,
+        "f1": 0.5608,
+        "mrr": 0.8974,
+        "ndcg": 0.9279,
+        "context_precision": 0.5308,
+        "context_fact_recall": 0.8269
+      },
+      "answer": {
+        "fact_coverage": 0.7391,
+        "faithfulness": 0.9783,
+        "answer_relevance": 0.8037,
+        "hallucination_rate": 0.0435
+      },
+      "abstention": {
+        "precision": 0.5714,
+        "recall": 0.8,
+        "f1": 0.6667,
+        "true_refusals": 4,
+        "wrong_refusals": 3,
+        "missed_refusals": 1
+      },
+      "latency_ms_p50": 3.35
+    },
+    "by_category": {
+      "ambiguous": {
+        "cases": 8,
+        "accuracy": 0.5
+      },
+      "direct_factual": {
+        "cases": 40,
+        "accuracy": 0.85
+      },
+      "misleading_premise": {
+        "cases": 10,
+        "accuracy": 0.7
+      },
+      "multi_document": {
+        "cases": 10,
+        "accuracy": 0.3
+      },
+      "multi_step": {
+        "cases": 10,
+        "accuracy": 0.3
+      },
+      "paraphrased": {
+        "cases": 16,
+        "accuracy": 0.25
+      },
+      "unsupported": {
+        "cases": 12,
+        "accuracy": 0.6667
+      }
+    },
+    "failures": {
+      "fact_not_in_retrieved_context": 8,
+      "wrongly_refused": 9,
+      "answer_missing_fact": 20,
+      "retrieval_miss_refused": 2,
+      "answered_unsupported": 4
+    },
+    "passed": 63,
+    "failed": 43
+  },
+  "hybrid_rerank": {
+    "overall": {
+      "cases": 106,
+      "answerable_cases": 94,
+      "unsupported_cases": 12,
+      "accuracy": 0.6038,
+      "accuracy_answerable": 0.5957,
+      "retrieval": {
+        "hit_rate": 0.9787,
+        "precision": 0.3988,
+        "recall": 0.9592,
+        "f1": 0.5634,
+        "mrr": 0.9379,
+        "ndcg": 0.9291,
+        "context_precision": 0.4979,
+        "context_fact_recall": 0.8936
+      },
+      "answer": {
+        "fact_coverage": 0.7202,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7904,
+        "hallucination_rate": 0.0
+      },
+      "abstention": {
+        "precision": 0.4444,
+        "recall": 0.6667,
+        "f1": 0.5333,
+        "true_refusals": 8,
+        "wrong_refusals": 10,
+        "missed_refusals": 4
+      },
+      "latency_ms_p50": 3.71
+    },
+    "test_split": {
+      "cases": 75,
+      "answerable_cases": 68,
+      "unsupported_cases": 7,
+      "accuracy": 0.56,
+      "accuracy_answerable": 0.5588,
+      "retrieval": {
+        "hit_rate": 0.9706,
+        "precision": 0.3953,
+        "recall": 0.9436,
+        "f1": 0.5572,
+        "mrr": 0.9461,
+        "ndcg": 0.9254,
+        "context_precision": 0.4853,
+        "context_fact_recall": 0.9191
+      },
+      "answer": {
+        "fact_coverage": 0.6917,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7909,
+        "hallucination_rate": 0.0
+      },
+      "abstention": {
+        "precision": 0.3333,
+        "recall": 0.5714,
+        "f1": 0.4211,
+        "true_refusals": 4,
+        "wrong_refusals": 8,
+        "missed_refusals": 3
+      },
+      "latency_ms_p50": 3.72
+    },
+    "dev_split": {
+      "cases": 31,
+      "answerable_cases": 26,
+      "unsupported_cases": 5,
+      "accuracy": 0.7097,
+      "accuracy_answerable": 0.6923,
+      "retrieval": {
+        "hit_rate": 1.0,
+        "precision": 0.4077,
+        "recall": 1.0,
+        "f1": 0.5792,
+        "mrr": 0.9167,
+        "ndcg": 0.939,
+        "context_precision": 0.5308,
+        "context_fact_recall": 0.8269
+      },
+      "answer": {
+        "fact_coverage": 0.7917,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7892,
+        "hallucination_rate": 0.0
+      },
+      "abstention": {
+        "precision": 0.6667,
+        "recall": 0.8,
+        "f1": 0.7273,
+        "true_refusals": 4,
+        "wrong_refusals": 2,
+        "missed_refusals": 1
+      },
+      "latency_ms_p50": 3.68
+    },
+    "by_category": {
+      "ambiguous": {
+        "cases": 8,
+        "accuracy": 0.5
+      },
+      "direct_factual": {
+        "cases": 40,
+        "accuracy": 0.875
+      },
+      "misleading_premise": {
+        "cases": 10,
+        "accuracy": 0.7
+      },
+      "multi_document": {
+        "cases": 10,
+        "accuracy": 0.3
+      },
+      "multi_step": {
+        "cases": 10,
+        "accuracy": 0.3
+      },
+      "paraphrased": {
+        "cases": 16,
+        "accuracy": 0.25
+      },
+      "unsupported": {
+        "cases": 12,
+        "accuracy": 0.6667
+      }
+    },
+    "failures": {
+      "fact_not_in_retrieved_context": 8,
+      "wrongly_refused": 8,
+      "answer_missing_fact": 20,
+      "retrieval_miss_refused": 2,
+      "answered_unsupported": 4
+    },
+    "passed": 64,
+    "failed": 42
+  }
+}
