@@ -1,0 +1,29 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: beacon
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: beacon
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U beacon"]
+      interval: 5s
+      retries: 10
+  app:
+    build: .
+    depends_on:
+      db: {condition: service_healthy}
+    ports: ["8000:8000"]
+    environment:
+      BEACON_DATABASE_URL: postgresql+psycopg://beacon:${POSTGRES_PASSWORD}@db:5432/beacon
+      BEACON_JWT_SECRET: ${BEACON_JWT_SECRET:?set BEACON_JWT_SECRET in .env}
+      BEACON_ADMIN_PASSWORD: ${BEACON_ADMIN_PASSWORD:?set BEACON_ADMIN_PASSWORD in .env}
+      BEACON_CORS_ORIGINS: '["http://localhost:8000"]'
+      BEACON_LLM_PROVIDER: ${BEACON_LLM_PROVIDER:-extractive}
+      BEACON_LLM_API_KEY: ${BEACON_LLM_API_KEY:-}
+      BEACON_LLM_MODEL: ${BEACON_LLM_MODEL:-}
+    volumes: [appdata:/app/backend/data]
+volumes:
+  pgdata:
+  appdata:
