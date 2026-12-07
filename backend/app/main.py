@@ -1,4 +1,4 @@
-"""Beacon Support API."""
+"""Beacon API."""
 import logging
 import time
 import uuid

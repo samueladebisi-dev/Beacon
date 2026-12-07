@@ -14,7 +14,7 @@ log = logging.getLogger("beacon.config")
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_prefix="BEACON_", env_file=".env", extra="ignore")
 
-    app_name: str = "Beacon Support"
+    app_name: str = "Beacon"
     env: str = "development"  # development | production | test
     database_url: str = f"sqlite:///{ROOT / 'data' / 'beacon.db'}"
     data_dir: Path = ROOT / "data"

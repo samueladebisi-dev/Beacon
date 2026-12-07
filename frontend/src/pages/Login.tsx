@@ -15,7 +15,7 @@ export default function Login() {
   };
   return (
     <div className="mx-auto mt-24 w-full max-w-sm p-4">
-      <h1 className="mb-1 text-2xl font-semibold">Beacon Support</h1>
+      <h1 className="mb-1 text-2xl font-semibold">Beacon</h1>
       <p className="mb-6 text-sm text-slate-500">Sign in to the support assistant.</p>
       <form onSubmit={submit} className="card space-y-4 p-5">
         <label className="block text-sm">Email<input className="input mt-1" type="email" value={email} onChange={(e) => setEmail(e.target.value)} required autoComplete="username" /></label>
