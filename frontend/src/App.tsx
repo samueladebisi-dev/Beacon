@@ -24,7 +24,7 @@ export default function App() {
   return (
     <div className="flex min-h-screen">
       <aside className="hidden w-56 shrink-0 flex-col border-r border-slate-200 bg-white p-4 md:flex">
-        <div className="mb-6 flex items-center gap-2 text-lg font-semibold"><BarChart3 className="h-5 w-5 text-brand-600" />Beacon Support</div>
+        <div className="mb-6 flex items-center gap-2 text-lg font-semibold"><BarChart3 className="h-5 w-5 text-brand-600" />Beacon</div>
         <nav className="flex flex-1 flex-col gap-1" aria-label="Main">
           {nav.filter((n) => !n.admin || user.role === "admin").map((n) => (
             <NavLink key={n.to} to={n.to} end={n.end}
